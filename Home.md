@@ -1,1 +1,2 @@
-Welcome to the WLED-RU wiki!
+<p align="center">Wiki к прошивке WLED-RU</p>
+<p align="center">Меню справа →</p>
